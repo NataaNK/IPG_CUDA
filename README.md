@@ -1,3 +1,26 @@
+> ### About this copy
+>
+> **This is not my code.** It is a snapshot of
+> [huawei-noah/Efficient-Computing](https://github.com/huawei-noah/Efficient-Computing),
+> by Huawei Noah's Ark Lab, kept under its original licences — the upstream README follows
+> below unchanged.
+>
+> I copied it to run **IPG** (*Image Processing GNN: Breaking Rigidity in Super-Resolution*,
+> Tian et al., CVPR 2024), which lives in `LowLevel/IPG/`, as one of the nine architectures
+> evaluated in my paper on domain-specific super-resolution of film cover art.
+>
+> My own contribution here is small and confined to `LowLevel/IPG/`:
+>
+> - `exec_NATALIA.py` — a CUDA inference runner taking the test set and scale as arguments
+> - `options/test_NATALIA_x4.yml` — the ×4 configuration for my cover-art test set
+> - `results/` — IPG's outputs on that set
+>
+> The benchmark itself, the datasets and the comparison against the other eight models are in
+> **[CoverSR-Optimization](https://github.com/NataaNK/CoverSR-Optimization)**.
+> Paper: [doi.org/10.2139/ssrn.7075310](https://doi.org/10.2139/ssrn.7075310)
+
+---
+
 # Efficient Computing
 
 This repo is a collection of Efficient-Computing methods developed by Huawei Noah's Ark Lab. 
